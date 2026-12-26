@@ -22,8 +22,7 @@ When a consuming page loads, the browser reads an image's `src` or an icon link'
 
 ## Configuration
 
-- `.gitignore` excludes local files and common tool output. Its build and test directory entries do not indicate an active toolchain.
-- `.vscode/settings.json` sets editor preferences, including LF line endings, a final newline, and trimming trailing whitespace. It does not configure asset delivery.
+`.gitignore` excludes local files and common tool output. Its build and test directory entries do not indicate an active toolchain.
 
 ## Build and publishing
 
